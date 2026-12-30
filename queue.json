@@ -1,0 +1,992 @@
+[
+ {
+  "id": "R01",
+  "publish_at_utc": "2027-01-01T14:00:00Z",
+  "us_eastern": "2027-01-01 09:00",
+  "video": "videos/R01.mp4",
+  "cover": "covers/R01.png",
+  "caption": "captions/R01.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R02",
+  "publish_at_utc": "2027-01-01T18:00:00Z",
+  "us_eastern": "2027-01-01 13:00",
+  "video": "videos/R02.mp4",
+  "cover": "covers/R02.png",
+  "caption": "captions/R02.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R03",
+  "publish_at_utc": "2027-01-02T01:00:00Z",
+  "us_eastern": "2027-01-01 20:00",
+  "video": "videos/R03.mp4",
+  "cover": "covers/R03.png",
+  "caption": "captions/R03.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R04",
+  "publish_at_utc": "2027-01-02T14:00:00Z",
+  "us_eastern": "2027-01-02 09:00",
+  "video": "videos/R04.mp4",
+  "cover": "covers/R04.png",
+  "caption": "captions/R04.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R05",
+  "publish_at_utc": "2027-01-02T18:00:00Z",
+  "us_eastern": "2027-01-02 13:00",
+  "video": "videos/R05.mp4",
+  "cover": "covers/R05.png",
+  "caption": "captions/R05.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R06",
+  "publish_at_utc": "2027-01-03T01:00:00Z",
+  "us_eastern": "2027-01-02 20:00",
+  "video": "videos/R06.mp4",
+  "cover": "covers/R06.png",
+  "caption": "captions/R06.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R08",
+  "publish_at_utc": "2027-01-03T14:00:00Z",
+  "us_eastern": "2027-01-03 09:00",
+  "video": "videos/R08.mp4",
+  "cover": "covers/R08.png",
+  "caption": "captions/R08.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R09",
+  "publish_at_utc": "2027-01-03T18:00:00Z",
+  "us_eastern": "2027-01-03 13:00",
+  "video": "videos/R09.mp4",
+  "cover": "covers/R09.png",
+  "caption": "captions/R09.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R10",
+  "publish_at_utc": "2027-01-04T01:00:00Z",
+  "us_eastern": "2027-01-03 20:00",
+  "video": "videos/R10.mp4",
+  "cover": "covers/R10.png",
+  "caption": "captions/R10.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R11",
+  "publish_at_utc": "2027-01-04T14:00:00Z",
+  "us_eastern": "2027-01-04 09:00",
+  "video": "videos/R11.mp4",
+  "cover": "covers/R11.png",
+  "caption": "captions/R11.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R12",
+  "publish_at_utc": "2027-01-04T18:00:00Z",
+  "us_eastern": "2027-01-04 13:00",
+  "video": "videos/R12.mp4",
+  "cover": "covers/R12.png",
+  "caption": "captions/R12.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R13",
+  "publish_at_utc": "2027-01-05T01:00:00Z",
+  "us_eastern": "2027-01-04 20:00",
+  "video": "videos/R13.mp4",
+  "cover": "covers/R13.png",
+  "caption": "captions/R13.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R14",
+  "publish_at_utc": "2027-01-05T14:00:00Z",
+  "us_eastern": "2027-01-05 09:00",
+  "video": "videos/R14.mp4",
+  "cover": "covers/R14.png",
+  "caption": "captions/R14.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R15",
+  "publish_at_utc": "2027-01-05T18:00:00Z",
+  "us_eastern": "2027-01-05 13:00",
+  "video": "videos/R15.mp4",
+  "cover": "covers/R15.png",
+  "caption": "captions/R15.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R16",
+  "publish_at_utc": "2027-01-06T01:00:00Z",
+  "us_eastern": "2027-01-05 20:00",
+  "video": "videos/R16.mp4",
+  "cover": "covers/R16.png",
+  "caption": "captions/R16.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R17",
+  "publish_at_utc": "2027-01-06T14:00:00Z",
+  "us_eastern": "2027-01-06 09:00",
+  "video": "videos/R17.mp4",
+  "cover": "covers/R17.png",
+  "caption": "captions/R17.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R18",
+  "publish_at_utc": "2027-01-06T18:00:00Z",
+  "us_eastern": "2027-01-06 13:00",
+  "video": "videos/R18.mp4",
+  "cover": "covers/R18.png",
+  "caption": "captions/R18.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R19",
+  "publish_at_utc": "2027-01-07T01:00:00Z",
+  "us_eastern": "2027-01-06 20:00",
+  "video": "videos/R19.mp4",
+  "cover": "covers/R19.png",
+  "caption": "captions/R19.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R20",
+  "publish_at_utc": "2027-01-07T14:00:00Z",
+  "us_eastern": "2027-01-07 09:00",
+  "video": "videos/R20.mp4",
+  "cover": "covers/R20.png",
+  "caption": "captions/R20.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R21",
+  "publish_at_utc": "2027-01-07T18:00:00Z",
+  "us_eastern": "2027-01-07 13:00",
+  "video": "videos/R21.mp4",
+  "cover": "covers/R21.png",
+  "caption": "captions/R21.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R22",
+  "publish_at_utc": "2027-01-08T01:00:00Z",
+  "us_eastern": "2027-01-07 20:00",
+  "video": "videos/R22.mp4",
+  "cover": "covers/R22.png",
+  "caption": "captions/R22.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R23",
+  "publish_at_utc": "2027-01-08T14:00:00Z",
+  "us_eastern": "2027-01-08 09:00",
+  "video": "videos/R23.mp4",
+  "cover": "covers/R23.png",
+  "caption": "captions/R23.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R24",
+  "publish_at_utc": "2027-01-08T18:00:00Z",
+  "us_eastern": "2027-01-08 13:00",
+  "video": "videos/R24.mp4",
+  "cover": "covers/R24.png",
+  "caption": "captions/R24.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R25",
+  "publish_at_utc": "2027-01-09T01:00:00Z",
+  "us_eastern": "2027-01-08 20:00",
+  "video": "videos/R25.mp4",
+  "cover": "covers/R25.png",
+  "caption": "captions/R25.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R26",
+  "publish_at_utc": "2027-01-09T14:00:00Z",
+  "us_eastern": "2027-01-09 09:00",
+  "video": "videos/R26.mp4",
+  "cover": "covers/R26.png",
+  "caption": "captions/R26.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R27",
+  "publish_at_utc": "2027-01-09T18:00:00Z",
+  "us_eastern": "2027-01-09 13:00",
+  "video": "videos/R27.mp4",
+  "cover": "covers/R27.png",
+  "caption": "captions/R27.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R28",
+  "publish_at_utc": "2027-01-10T01:00:00Z",
+  "us_eastern": "2027-01-09 20:00",
+  "video": "videos/R28.mp4",
+  "cover": "covers/R28.png",
+  "caption": "captions/R28.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R30",
+  "publish_at_utc": "2027-01-10T14:00:00Z",
+  "us_eastern": "2027-01-10 09:00",
+  "video": "videos/R30.mp4",
+  "cover": "covers/R30.png",
+  "caption": "captions/R30.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R31",
+  "publish_at_utc": "2027-01-10T18:00:00Z",
+  "us_eastern": "2027-01-10 13:00",
+  "video": "videos/R31.mp4",
+  "cover": "covers/R31.png",
+  "caption": "captions/R31.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R32",
+  "publish_at_utc": "2027-01-11T01:00:00Z",
+  "us_eastern": "2027-01-10 20:00",
+  "video": "videos/R32.mp4",
+  "cover": "covers/R32.png",
+  "caption": "captions/R32.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R33",
+  "publish_at_utc": "2027-01-11T14:00:00Z",
+  "us_eastern": "2027-01-11 09:00",
+  "video": "videos/R33.mp4",
+  "cover": "covers/R33.png",
+  "caption": "captions/R33.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R34",
+  "publish_at_utc": "2027-01-11T18:00:00Z",
+  "us_eastern": "2027-01-11 13:00",
+  "video": "videos/R34.mp4",
+  "cover": "covers/R34.png",
+  "caption": "captions/R34.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R35",
+  "publish_at_utc": "2027-01-12T01:00:00Z",
+  "us_eastern": "2027-01-11 20:00",
+  "video": "videos/R35.mp4",
+  "cover": "covers/R35.png",
+  "caption": "captions/R35.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R36",
+  "publish_at_utc": "2027-01-12T14:00:00Z",
+  "us_eastern": "2027-01-12 09:00",
+  "video": "videos/R36.mp4",
+  "cover": "covers/R36.png",
+  "caption": "captions/R36.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R37",
+  "publish_at_utc": "2027-01-12T18:00:00Z",
+  "us_eastern": "2027-01-12 13:00",
+  "video": "videos/R37.mp4",
+  "cover": "covers/R37.png",
+  "caption": "captions/R37.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R38",
+  "publish_at_utc": "2027-01-13T01:00:00Z",
+  "us_eastern": "2027-01-12 20:00",
+  "video": "videos/R38.mp4",
+  "cover": "covers/R38.png",
+  "caption": "captions/R38.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R39",
+  "publish_at_utc": "2027-01-13T14:00:00Z",
+  "us_eastern": "2027-01-13 09:00",
+  "video": "videos/R39.mp4",
+  "cover": "covers/R39.png",
+  "caption": "captions/R39.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R40",
+  "publish_at_utc": "2027-01-13T18:00:00Z",
+  "us_eastern": "2027-01-13 13:00",
+  "video": "videos/R40.mp4",
+  "cover": "covers/R40.png",
+  "caption": "captions/R40.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R41",
+  "publish_at_utc": "2027-01-14T01:00:00Z",
+  "us_eastern": "2027-01-13 20:00",
+  "video": "videos/R41.mp4",
+  "cover": "covers/R41.png",
+  "caption": "captions/R41.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R42",
+  "publish_at_utc": "2027-01-14T14:00:00Z",
+  "us_eastern": "2027-01-14 09:00",
+  "video": "videos/R42.mp4",
+  "cover": "covers/R42.png",
+  "caption": "captions/R42.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R48",
+  "publish_at_utc": "2027-01-14T18:00:00Z",
+  "us_eastern": "2027-01-14 13:00",
+  "video": "videos/R48.mp4",
+  "cover": "covers/R48.png",
+  "caption": "captions/R48.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R49",
+  "publish_at_utc": "2027-01-15T01:00:00Z",
+  "us_eastern": "2027-01-14 20:00",
+  "video": "videos/R49.mp4",
+  "cover": "covers/R49.png",
+  "caption": "captions/R49.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R50",
+  "publish_at_utc": "2027-01-15T14:00:00Z",
+  "us_eastern": "2027-01-15 09:00",
+  "video": "videos/R50.mp4",
+  "cover": "covers/R50.png",
+  "caption": "captions/R50.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R51",
+  "publish_at_utc": "2027-01-15T18:00:00Z",
+  "us_eastern": "2027-01-15 13:00",
+  "video": "videos/R51.mp4",
+  "cover": "covers/R51.png",
+  "caption": "captions/R51.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R52",
+  "publish_at_utc": "2027-01-16T01:00:00Z",
+  "us_eastern": "2027-01-15 20:00",
+  "video": "videos/R52.mp4",
+  "cover": "covers/R52.png",
+  "caption": "captions/R52.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R53",
+  "publish_at_utc": "2027-01-16T14:00:00Z",
+  "us_eastern": "2027-01-16 09:00",
+  "video": "videos/R53.mp4",
+  "cover": "covers/R53.png",
+  "caption": "captions/R53.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R54",
+  "publish_at_utc": "2027-01-16T18:00:00Z",
+  "us_eastern": "2027-01-16 13:00",
+  "video": "videos/R54.mp4",
+  "cover": "covers/R54.png",
+  "caption": "captions/R54.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R55",
+  "publish_at_utc": "2027-01-17T01:00:00Z",
+  "us_eastern": "2027-01-16 20:00",
+  "video": "videos/R55.mp4",
+  "cover": "covers/R55.png",
+  "caption": "captions/R55.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R56",
+  "publish_at_utc": "2027-01-17T14:00:00Z",
+  "us_eastern": "2027-01-17 09:00",
+  "video": "videos/R56.mp4",
+  "cover": "covers/R56.png",
+  "caption": "captions/R56.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R57",
+  "publish_at_utc": "2027-01-17T18:00:00Z",
+  "us_eastern": "2027-01-17 13:00",
+  "video": "videos/R57.mp4",
+  "cover": "covers/R57.png",
+  "caption": "captions/R57.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R58",
+  "publish_at_utc": "2027-01-18T01:00:00Z",
+  "us_eastern": "2027-01-17 20:00",
+  "video": "videos/R58.mp4",
+  "cover": "covers/R58.png",
+  "caption": "captions/R58.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R59",
+  "publish_at_utc": "2027-01-18T14:00:00Z",
+  "us_eastern": "2027-01-18 09:00",
+  "video": "videos/R59.mp4",
+  "cover": "covers/R59.png",
+  "caption": "captions/R59.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R60",
+  "publish_at_utc": "2027-01-18T18:00:00Z",
+  "us_eastern": "2027-01-18 13:00",
+  "video": "videos/R60.mp4",
+  "cover": "covers/R60.png",
+  "caption": "captions/R60.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R61",
+  "publish_at_utc": "2027-01-19T01:00:00Z",
+  "us_eastern": "2027-01-18 20:00",
+  "video": "videos/R61.mp4",
+  "cover": "covers/R61.png",
+  "caption": "captions/R61.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R62",
+  "publish_at_utc": "2027-01-19T14:00:00Z",
+  "us_eastern": "2027-01-19 09:00",
+  "video": "videos/R62.mp4",
+  "cover": "covers/R62.png",
+  "caption": "captions/R62.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R63",
+  "publish_at_utc": "2027-01-19T18:00:00Z",
+  "us_eastern": "2027-01-19 13:00",
+  "video": "videos/R63.mp4",
+  "cover": "covers/R63.png",
+  "caption": "captions/R63.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R64",
+  "publish_at_utc": "2027-01-20T01:00:00Z",
+  "us_eastern": "2027-01-19 20:00",
+  "video": "videos/R64.mp4",
+  "cover": "covers/R64.png",
+  "caption": "captions/R64.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R65",
+  "publish_at_utc": "2027-01-20T14:00:00Z",
+  "us_eastern": "2027-01-20 09:00",
+  "video": "videos/R65.mp4",
+  "cover": "covers/R65.png",
+  "caption": "captions/R65.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R66",
+  "publish_at_utc": "2027-01-20T18:00:00Z",
+  "us_eastern": "2027-01-20 13:00",
+  "video": "videos/R66.mp4",
+  "cover": "covers/R66.png",
+  "caption": "captions/R66.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R67",
+  "publish_at_utc": "2027-01-21T01:00:00Z",
+  "us_eastern": "2027-01-20 20:00",
+  "video": "videos/R67.mp4",
+  "cover": "covers/R67.png",
+  "caption": "captions/R67.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R68",
+  "publish_at_utc": "2027-01-21T14:00:00Z",
+  "us_eastern": "2027-01-21 09:00",
+  "video": "videos/R68.mp4",
+  "cover": "covers/R68.png",
+  "caption": "captions/R68.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R69",
+  "publish_at_utc": "2027-01-21T18:00:00Z",
+  "us_eastern": "2027-01-21 13:00",
+  "video": "videos/R69.mp4",
+  "cover": "covers/R69.png",
+  "caption": "captions/R69.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R70",
+  "publish_at_utc": "2027-01-22T01:00:00Z",
+  "us_eastern": "2027-01-21 20:00",
+  "video": "videos/R70.mp4",
+  "cover": "covers/R70.png",
+  "caption": "captions/R70.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R71",
+  "publish_at_utc": "2027-01-22T14:00:00Z",
+  "us_eastern": "2027-01-22 09:00",
+  "video": "videos/R71.mp4",
+  "cover": "covers/R71.png",
+  "caption": "captions/R71.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R72",
+  "publish_at_utc": "2027-01-22T18:00:00Z",
+  "us_eastern": "2027-01-22 13:00",
+  "video": "videos/R72.mp4",
+  "cover": "covers/R72.png",
+  "caption": "captions/R72.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R73",
+  "publish_at_utc": "2027-01-23T01:00:00Z",
+  "us_eastern": "2027-01-22 20:00",
+  "video": "videos/R73.mp4",
+  "cover": "covers/R73.png",
+  "caption": "captions/R73.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R74",
+  "publish_at_utc": "2027-01-23T14:00:00Z",
+  "us_eastern": "2027-01-23 09:00",
+  "video": "videos/R74.mp4",
+  "cover": "covers/R74.png",
+  "caption": "captions/R74.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R75",
+  "publish_at_utc": "2027-01-23T18:00:00Z",
+  "us_eastern": "2027-01-23 13:00",
+  "video": "videos/R75.mp4",
+  "cover": "covers/R75.png",
+  "caption": "captions/R75.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R76",
+  "publish_at_utc": "2027-01-24T01:00:00Z",
+  "us_eastern": "2027-01-23 20:00",
+  "video": "videos/R76.mp4",
+  "cover": "covers/R76.png",
+  "caption": "captions/R76.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R77",
+  "publish_at_utc": "2027-01-24T14:00:00Z",
+  "us_eastern": "2027-01-24 09:00",
+  "video": "videos/R77.mp4",
+  "cover": "covers/R77.png",
+  "caption": "captions/R77.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R78",
+  "publish_at_utc": "2027-01-24T18:00:00Z",
+  "us_eastern": "2027-01-24 13:00",
+  "video": "videos/R78.mp4",
+  "cover": "covers/R78.png",
+  "caption": "captions/R78.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R79",
+  "publish_at_utc": "2027-01-25T01:00:00Z",
+  "us_eastern": "2027-01-24 20:00",
+  "video": "videos/R79.mp4",
+  "cover": "covers/R79.png",
+  "caption": "captions/R79.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R80",
+  "publish_at_utc": "2027-01-25T14:00:00Z",
+  "us_eastern": "2027-01-25 09:00",
+  "video": "videos/R80.mp4",
+  "cover": "covers/R80.png",
+  "caption": "captions/R80.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R81",
+  "publish_at_utc": "2027-01-25T18:00:00Z",
+  "us_eastern": "2027-01-25 13:00",
+  "video": "videos/R81.mp4",
+  "cover": "covers/R81.png",
+  "caption": "captions/R81.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R82",
+  "publish_at_utc": "2027-01-26T01:00:00Z",
+  "us_eastern": "2027-01-25 20:00",
+  "video": "videos/R82.mp4",
+  "cover": "covers/R82.png",
+  "caption": "captions/R82.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R83",
+  "publish_at_utc": "2027-01-26T14:00:00Z",
+  "us_eastern": "2027-01-26 09:00",
+  "video": "videos/R83.mp4",
+  "cover": "covers/R83.png",
+  "caption": "captions/R83.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R84",
+  "publish_at_utc": "2027-01-26T18:00:00Z",
+  "us_eastern": "2027-01-26 13:00",
+  "video": "videos/R84.mp4",
+  "cover": "covers/R84.png",
+  "caption": "captions/R84.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R85",
+  "publish_at_utc": "2027-01-27T01:00:00Z",
+  "us_eastern": "2027-01-26 20:00",
+  "video": "videos/R85.mp4",
+  "cover": "covers/R85.png",
+  "caption": "captions/R85.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R86",
+  "publish_at_utc": "2027-01-27T14:00:00Z",
+  "us_eastern": "2027-01-27 09:00",
+  "video": "videos/R86.mp4",
+  "cover": "covers/R86.png",
+  "caption": "captions/R86.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R87",
+  "publish_at_utc": "2027-01-27T18:00:00Z",
+  "us_eastern": "2027-01-27 13:00",
+  "video": "videos/R87.mp4",
+  "cover": "covers/R87.png",
+  "caption": "captions/R87.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R88",
+  "publish_at_utc": "2027-01-28T01:00:00Z",
+  "us_eastern": "2027-01-27 20:00",
+  "video": "videos/R88.mp4",
+  "cover": "covers/R88.png",
+  "caption": "captions/R88.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R89",
+  "publish_at_utc": "2027-01-28T14:00:00Z",
+  "us_eastern": "2027-01-28 09:00",
+  "video": "videos/R89.mp4",
+  "cover": "covers/R89.png",
+  "caption": "captions/R89.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R90",
+  "publish_at_utc": "2027-01-28T18:00:00Z",
+  "us_eastern": "2027-01-28 13:00",
+  "video": "videos/R90.mp4",
+  "cover": "covers/R90.png",
+  "caption": "captions/R90.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R91",
+  "publish_at_utc": "2027-01-29T01:00:00Z",
+  "us_eastern": "2027-01-28 20:00",
+  "video": "videos/R91.mp4",
+  "cover": "covers/R91.png",
+  "caption": "captions/R91.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R92",
+  "publish_at_utc": "2027-01-29T14:00:00Z",
+  "us_eastern": "2027-01-29 09:00",
+  "video": "videos/R92.mp4",
+  "cover": "covers/R92.png",
+  "caption": "captions/R92.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R07",
+  "publish_at_utc": "2027-01-31T18:00:00Z",
+  "us_eastern": "2027-01-31 13:00",
+  "video": "videos/R07.mp4",
+  "cover": "covers/R07.png",
+  "caption": "captions/R07.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R29",
+  "publish_at_utc": "2027-02-22T18:00:00Z",
+  "us_eastern": "2027-02-22 13:00",
+  "video": "videos/R29.mp4",
+  "cover": "covers/R29.png",
+  "caption": "captions/R29.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R47",
+  "publish_at_utc": "2027-03-31T17:00:00Z",
+  "us_eastern": "2027-03-31 13:00",
+  "video": "videos/R47.mp4",
+  "cover": "covers/R47.png",
+  "caption": "captions/R47.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R93",
+  "publish_at_utc": "2027-04-10T17:00:00Z",
+  "us_eastern": "2027-04-10 13:00",
+  "video": "videos/R93.mp4",
+  "cover": "covers/R93.png",
+  "caption": "captions/R93.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R94",
+  "publish_at_utc": "2027-04-15T17:00:00Z",
+  "us_eastern": "2027-04-15 13:00",
+  "video": "videos/R94.mp4",
+  "cover": "covers/R94.png",
+  "caption": "captions/R94.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R95",
+  "publish_at_utc": "2027-04-30T17:00:00Z",
+  "us_eastern": "2027-04-30 13:00",
+  "video": "videos/R95.mp4",
+  "cover": "covers/R95.png",
+  "caption": "captions/R95.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R96",
+  "publish_at_utc": "2027-05-31T17:00:00Z",
+  "us_eastern": "2027-05-31 13:00",
+  "video": "videos/R96.mp4",
+  "cover": "covers/R96.png",
+  "caption": "captions/R96.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R97",
+  "publish_at_utc": "2027-06-30T17:00:00Z",
+  "us_eastern": "2027-06-30 13:00",
+  "video": "videos/R97.mp4",
+  "cover": "covers/R97.png",
+  "caption": "captions/R97.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R43",
+  "publish_at_utc": "2027-07-31T17:00:00Z",
+  "us_eastern": "2027-07-31 13:00",
+  "video": "videos/R43.mp4",
+  "cover": "covers/R43.png",
+  "caption": "captions/R43.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R44",
+  "publish_at_utc": "2027-08-31T17:00:00Z",
+  "us_eastern": "2027-08-31 13:00",
+  "video": "videos/R44.mp4",
+  "cover": "covers/R44.png",
+  "caption": "captions/R44.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R45",
+  "publish_at_utc": "2027-09-30T17:00:00Z",
+  "us_eastern": "2027-09-30 13:00",
+  "video": "videos/R45.mp4",
+  "cover": "covers/R45.png",
+  "caption": "captions/R45.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R46",
+  "publish_at_utc": "2027-10-31T17:00:00Z",
+  "us_eastern": "2027-10-31 13:00",
+  "video": "videos/R46.mp4",
+  "cover": "covers/R46.png",
+  "caption": "captions/R46.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R98",
+  "publish_at_utc": "2027-11-30T18:00:00Z",
+  "us_eastern": "2027-11-30 13:00",
+  "video": "videos/R98.mp4",
+  "cover": "covers/R98.png",
+  "caption": "captions/R98.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ },
+ {
+  "id": "R99",
+  "publish_at_utc": "2027-12-31T18:00:00Z",
+  "us_eastern": "2027-12-31 13:00",
+  "video": "videos/R99.mp4",
+  "cover": "covers/R99.png",
+  "caption": "captions/R99.txt",
+  "is_ai_generated": true,
+  "published_id": null
+ }
+]
